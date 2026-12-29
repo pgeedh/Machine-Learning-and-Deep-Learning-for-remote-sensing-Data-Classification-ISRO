@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "isro-farmland"
+version = "1.0.0"
+description = "Farmland mapping for India from four-band satellite imagery, with deep learning explained."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Pruthvi Omkar Geedh" }]
+requires-python = ">=3.9"
+dependencies = ["numpy>=1.24", "torch>=2.1", "rasterio>=1.3", "pillow>=9"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["isro_farmland"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
